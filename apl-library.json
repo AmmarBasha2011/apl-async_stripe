@@ -2,7 +2,7 @@
   "name": "async_stripe",
   "package": "async-stripe",
   "version": "1.0.0",
-  "title": "مكتبة async_stripe — مكتبة async_stripe للغة APL للغة APL",
+  "title": "مكتبة async_stripe للغة APL",
   "description": "مكتبة async_stripe للغة APL. كلمات عربية للغة APL تلف حزمة async_stripe.",
   "entry": "async_stripe_funcs.py",
   "license": "PSF-2.0",
